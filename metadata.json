@@ -1,0 +1,6 @@
+{
+  "name": "Okuma Destek Asistanı",
+  "description": "Öğrenciler için disleksi dostu metin sadeleştirme, biyonik okuma, heceleme, sesli okuma, her yaşa özel eğitici oyunlar ve proje sunumu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
