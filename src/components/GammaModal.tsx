@@ -17,7 +17,7 @@ interface GammaModalProps {
   onClose: () => void;
 }
 
-const DEFAULT_GAMMA_URL = 'https://gamma.app/embed/disleksi-ve-okuma-destek-asistani-tanitimi';
+const DEFAULT_GAMMA_URL = 'https://gamma.app/embed/kv7p8vago5k8sg4';
 const STORAGE_KEY = 'okuma_asistani_gamma_presentation_url';
 
 export const GammaModal: React.FC<GammaModalProps> = ({ isOpen, onClose }) => {

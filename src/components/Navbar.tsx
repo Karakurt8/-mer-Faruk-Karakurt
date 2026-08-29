@@ -12,6 +12,7 @@ import {
   Wand2,
   Gamepad2,
   Presentation,
+  ExternalLink,
 } from 'lucide-react';
 
 interface NavbarProps {
@@ -63,17 +64,20 @@ export const Navbar: React.FC<NavbarProps> = ({
         <div className="flex items-center justify-between gap-3 flex-wrap">
           {/* Top-Left: Gamma Presentation Button & Brand Logo */}
           <div className="flex items-center gap-2.5 sm:gap-3">
-            {/* Presentation Button (Top-Left Corner) */}
-            <button
+            {/* Presentation Link Button (Opens https://gamma.app/docs/kv7p8vago5k8sg4 in new tab) */}
+            <a
               id="open-gamma-presentation-btn"
-              onClick={onOpenGamma}
+              href="https://gamma.app/docs/kv7p8vago5k8sg4"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-2xl bg-gradient-to-r from-indigo-600 via-purple-600 to-indigo-700 hover:from-indigo-700 hover:to-purple-800 text-white font-bold text-xs shadow-md transition-all active:scale-95 border border-indigo-300/40 shrink-0 group ring-2 ring-indigo-400/20"
-              title="İnteraktif Proje Sunumu"
+              title="Gamma Proje Sunumunu Yeni Sekmede Aç"
             >
               <Presentation className="w-4 h-4 text-indigo-200 group-hover:scale-110 transition-transform" />
               <span className="font-extrabold tracking-tight">Sunum</span>
+              <ExternalLink className="w-3.5 h-3.5 text-indigo-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse hidden sm:inline-block"></span>
-            </button>
+            </a>
 
             <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-tr from-amber-500 to-orange-400 text-white flex items-center justify-center shadow-md shrink-0">
               <BookOpen className="w-5 h-5 sm:w-6 sm:h-6" />
